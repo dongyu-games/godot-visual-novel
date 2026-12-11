@@ -12,6 +12,7 @@ A simple visual novel example developed using Godot.
 * Text history
 * TODO:
   - Responsive UI
+  - Fast forward
 
 ## About
 * **Program**: [Snowy](mailto:snowyyang@outlook.com)
